@@ -1,18 +1,24 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="EditLab multimedia lesson on video editing in CapCut Desktop—covering editing fundamentals, production workflow, principles of a good edit, storyboard, and camera language.">
-  <meta name="theme-color" content="#0b0e14">
+  <meta name="description"
+    content="EditLab multimedia lesson on video editing in CapCut Desktop—covering editing fundamentals, production workflow, principles of a good edit, storyboard, and camera language.">
+  <meta name="theme-color" content="#000000">
   <title>CapCut Desktop Video Editing | EditLab</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0e14'/%3E%3Cpath d='M11 8l13 8-13 8V8z' fill='%2300d4c8'/%3E%3C/svg%3E">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000000'/%3E%3Cpath d='M11 8l13 8-13 8V8z' fill='%2300d4c8'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=11">
+  <script src="js/script.js?v=8" defer></script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -20,19 +26,19 @@
     <div class="scroll-progress" aria-hidden="true"></div>
     <nav class="shell nav" aria-label="Main navigation">
       <a class="brand" href="#home">
-        <img class="brand-logo" src="assets/editlab-logo.png" alt="EditLab" width="1024" height="512">
+        <img class="brand-logo" src="assets/editlab-dark.png" alt="EditLab" width="2172" height="724">
       </a>
-      <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation">
+      <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false"
+        aria-label="Open navigation">
         <span></span><span></span><span></span>
       </button>
       <div id="nav-links" class="nav-links">
         <a href="#home" aria-current="location">Overview</a>
-        <a href="#video">Lesson Video</a>
+        <a href="#video">Tutorial</a>
         <a href="#learn">Fundamentals</a>
         <a href="#workflow">Workflow</a>
         <a href="#principles">Principles</a>
         <a href="#storyboard">Storyboard &amp; Camera</a>
-        <a class="button nav-cta" href="#video">Watch Lesson</a>
       </div>
     </nav>
   </header>
@@ -40,39 +46,37 @@
   <main id="main" tabindex="-1">
     <!-- Hero: Full-Span CapCut Studio Poster -->
     <section class="hero" id="home" aria-labelledby="lesson-title">
-      <div class="hero-glow" aria-hidden="true"></div>
       <div class="shell hero-shell">
         <div class="hero-copy">
-          <h1 id="lesson-title">CRAFT YOUR<br><em>first cut.</em></h1>
+          <p class="lesson-label">CapCut Desktop <span>4 min lesson</span></p>
+          <h1 id="lesson-title">Craft your<br>first cut.</h1>
           <p class="hero-description">
-            Master multi-track editing in <strong>CapCut Desktop</strong>. Import raw footage, shape timing on the timeline, balance narration and music, style crisp captions, and export a polished short film.
+            Trim your clips, mix narration with music, and add captions. Follow the “Look&nbsp;closer” edit from a blank
+            timeline to the final export.
           </p>
           <div class="actions">
             <a href="#video" class="button hero-primary">
-              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              Watch the Video Lesson
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              Watch tutorial
             </a>
-            <a href="#learn" class="button hero-secondary">Explore Fundamentals</a>
+            <a href="#learn" class="button hero-secondary">Explore the basics &darr;</a>
           </div>
         </div>
 
-        <ul class="hero-specs" aria-label="Desktop workspace highlights">
-          <li>
-            <span class="spec-tag">EXPORT SPEC</span>
-            <strong>1080p MP4</strong>
-            <span>H.264 &middot; Recommended bitrate &middot; 30fps</span>
-          </li>
-          <li class="spec-accent">
-            <span class="spec-tag">TIMELINE STACK</span>
-            <strong>Multi-Track NLE</strong>
-            <span>Video, FX, Filters, Text &amp; Audio lanes</span>
-          </li>
-          <li>
-            <span class="spec-tag">WORKFLOW</span>
-            <strong>Non-Destructive</strong>
-            <span>Trim &amp; split freely; originals stay intact</span>
-          </li>
-        </ul>
+        <div class="shot-preview" role="group" aria-label="Compare camera shots">
+          <img id="shot-image" src="assets/cinema/shot-wide.jpg" alt="Two hikers crossing a mountain valley"
+            fetchpriority="high">
+          <div class="shot-picker">
+            <button type="button" aria-pressed="true"><img src="assets/cinema/shot-wide.jpg" alt=""
+                data-description="Two hikers crossing a mountain valley">Wide</button>
+            <button type="button" aria-pressed="false"><img src="assets/cinema/shot-medium.jpg" alt=""
+                data-description="Waist-up portrait on a city street">Medium</button>
+            <button type="button" aria-pressed="false"><img src="assets/cinema/shot-closeup.jpg" alt=""
+                data-description="A face filling the frame against blurred lights">Close-up</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -80,104 +84,129 @@
     <section id="video" class="section screening-section" aria-labelledby="video-heading">
       <div class="shell">
         <div class="video-layout">
-          <div class="video-copy">
-            <span class="eyebrow-dark">LESSON VIDEO</span>
-            <h2 id="video-heading">See the full <em>desktop edit.</em></h2>
-            <p>Watch how local video clips, still images, titles, voice-over, sound effects, music, and captions come together inside CapCut Desktop from an empty timeline to a finished 1080p MP4 export.</p>
-            <dl class="lesson-meta">
-              <div><dt>Software</dt><dd>CapCut Desktop (Windows)</dd></div>
-              <div><dt>Runtime</dt><dd>4 minutes</dd></div>
-              <div><dt>Output</dt><dd>1080p &middot; H.264 &middot; MP4 &middot; 30 fps</dd></div>
-              <div><dt>Subtitles</dt><dd>English (CC)</dd></div>
-            </dl>
-          </div>
+          <header class="video-copy">
+            <h2 id="video-heading">CapCut Desktop tutorial</h2>
+            <p>Start with an empty timeline and see how two scenes come together.</p>
+          </header>
+          <dl class="lesson-meta">
+            <div>
+              <dt>Software</dt>
+              <dd>CapCut Desktop (Windows)</dd>
+            </div>
+            <div>
+              <dt>Runtime</dt>
+              <dd>4 minutes</dd>
+            </div>
+            <div>
+              <dt>Output</dt>
+              <dd>1080p &middot; H.264 &middot; MP4 &middot; 30 fps</dd>
+            </div>
+            <div>
+              <dt>Subtitles</dt>
+              <dd>English (CC)</dd>
+            </div>
+          </dl>
 
           <figure class="video-bezel">
-            <video id="lesson-video" class="lesson-video" controls preload="metadata" playsinline aria-label="CapCut Desktop 4-Minute Tutorial">
-              <source src="assets/video/CapCut-Tutorial-4min-Edited.mp4" type="video/mp4">
-              <track id="lesson-subtitles" kind="subtitles" src="assets/video/capcut-tutorial-en.vtt" srclang="en" label="English">
+            <video id="lesson-video" class="lesson-video" poster="assets/lesson/workspace.jpg" controls
+              preload="metadata" playsinline aria-label="CapCut Desktop 4-Minute Tutorial">
+              <source src="assets/video/EditLab_Video.mp4" type="video/mp4">
+
               Your browser does not support HTML5 video.
             </video>
-            <figcaption class="video-caption-bar">
-              <span>Subtitles: English</span>
-              <button type="button" class="cc-toggle" id="cc-toggle" aria-pressed="false">CC: OFF</button>
-            </figcaption>
+
+            <p id="playback-status" role="status"></p>
           </figure>
         </div>
       </div>
     </section>
 
     <!-- Editing Fundamentals -->
-    <section id="learn" class="section light-band">
+    <section id="learn" aria-labelledby="learn-heading" class="section base-band">
       <div class="shell">
         <div class="fundamentals-split">
           <header class="section-head">
-            <span class="eyebrow">01 / EDITING FUNDAMENTALS</span>
-            <h2>What is <em>video editing?</em></h2>
-            <p>Video editing transforms raw media into a coherent presentation. Every decision&mdash;what you keep, trim, layer, or emphasize&mdash;shapes what viewers see, hear, and understand.</p>
+            <h2 id="learn-heading">Editing fundamentals</h2>
+            <p>Video editing transforms raw media into a coherent presentation. Every decision&mdash;what you keep,
+              trim, layer, or emphasize&mdash;shapes what viewers see, hear, and understand.</p>
           </header>
 
           <div class="basics-grid">
-            <article class="studio-card"><span class="card-num">01</span><h3>What to show</h3><p>Choose only the footage and frames that communicate the core idea.</p></article>
-            <article class="studio-card"><span class="card-num">02</span><h3>When to show it</h3><p>Sequence shots so each moment builds naturally on the previous clip.</p></article>
-            <article class="studio-card"><span class="card-num">03</span><h3>How long to hold</h3><p>Control pacing with trims and speed adjustments so details register clearly.</p></article>
-            <article class="studio-card"><span class="card-num">04</span><h3>What to hear</h3><p>Balance dialogue, voice-over, music, and sound effects to direct focus.</p></article>
-            <article class="studio-card"><span class="card-num">05</span><h3>How to connect scenes</h3><p>Use clean cuts or intentional transitions like fades and dissolves.</p></article>
-            <article class="studio-card card-highlight"><span class="card-num">06</span><h3>What to emphasize</h3><p>Highlight key moments with framing, typography, contrast, or audio cues.</p></article>
+            <article class="studio-card">
+              <h3>What to show</h3>
+              <p>Choose only the footage and frames that communicate the core idea.</p>
+            </article>
+            <article class="studio-card">
+              <h3>When to show it</h3>
+              <p>Sequence shots so each moment builds naturally on the previous clip.</p>
+            </article>
+            <article class="studio-card">
+              <h3>How long to hold</h3>
+              <p>Control pacing with trims and speed adjustments so details register clearly.</p>
+            </article>
+            <article class="studio-card">
+              <h3>What to hear</h3>
+              <p>Balance dialogue, voice-over, music, and sound effects to direct focus.</p>
+            </article>
+            <article class="studio-card">
+              <h3>How to connect scenes</h3>
+              <p>Use clean cuts or intentional transitions like fades and dissolves.</p>
+            </article>
+            <article class="studio-card">
+              <h3>What to emphasize</h3>
+              <p>Highlight key moments with framing, typography, contrast, or audio cues.</p>
+            </article>
           </div>
         </div>
 
-        <div class="pipeline-strip" aria-label="From raw footage to final video">
+        <div role="group" class="pipeline-strip" aria-label="From raw footage to final video">
           <div class="pipe-step">
-            <span class="pipe-kicker">STAGE 01</span>
-            <h3>Raw Footage</h3>
+            <strong>Raw footage</strong>
             <p>Unorganized clips, still images, voice recordings, and music tracks.</p>
           </div>
           <span class="pipe-sep" aria-hidden="true">&rarr;</span>
           <div class="pipe-step">
-            <span class="pipe-kicker">STAGE 02</span>
-            <h3>Editing</h3>
+            <strong>Editing</strong>
             <p>Select, split, trim, arrange, layer effects, and balance sound on the timeline.</p>
           </div>
           <span class="pipe-sep" aria-hidden="true">&rarr;</span>
-          <div class="pipe-step pipe-final">
-            <span class="pipe-kicker">STAGE 03</span>
-            <h3>Final Video</h3>
-            <p>An intentional, verified presentation ready to export and share.</p>
+          <div class="pipe-step">
+            <strong>Final video</strong>
+            <p>Preview the edit, check the sound, then export and share.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Production Workflow -->
-    <section id="workflow" class="section soft-band">
+    <section id="workflow" aria-labelledby="workflow-heading" class="section soft-band">
       <div class="shell">
         <header class="section-head">
-          <span class="eyebrow">02 / PRODUCTION WORKFLOW</span>
-          <h2>The production <em>workflow</em></h2>
-          <p>Strong edits start long before you drag clips onto the timeline. Plan the story, capture clean media, then refine everything in post-production.</p>
+          <h2 id="workflow-heading">Production workflow</h2>
+          <p>Strong edits start long before you drag clips onto the timeline. Plan the story, capture clean media, then
+            refine everything in post-production.</p>
         </header>
 
         <ol class="workflow">
           <li>
-            <span class="stage-no" aria-hidden="true">01</span>
             <div>
               <h3>Pre-Production</h3>
-              <p>Choose a topic, write the script, and prepare a <a href="#storyboard">storyboard</a>. Plan shots, locations, and audio cues before recording.</p>
+              <p>Choose a topic, write the script, and prepare a <a href="#storyboard">storyboard</a>. Plan shots,
+                locations, and audio cues before recording.</p>
             </div>
           </li>
           <li>
-            <span class="stage-no" aria-hidden="true">02</span>
             <div>
               <h3>Production</h3>
-              <p>Record the planned video, dialogue, and narration. Capture extra coverage and ambient sound to support smooth scene changes.</p>
+              <p>Record the planned video, dialogue, and narration. Capture extra coverage and ambient sound to support
+                smooth scene changes.</p>
             </div>
           </li>
           <li class="featured">
-            <span class="stage-no" aria-hidden="true">03</span>
             <div>
               <h3>Post-Production</h3>
-              <p>Import media into CapCut Desktop, cut unwanted sections, arrange clips, add transitions, titles, filters, and balanced audio, then audit and export.</p>
+              <p>Import media into CapCut Desktop, cut unwanted sections, arrange clips, add transitions, titles,
+                filters, and balanced audio, then preview and export.</p>
               <a href="#video">Watch the CapCut workflow &rarr;</a>
             </div>
           </li>
@@ -186,68 +215,86 @@
     </section>
 
     <!-- Principles of a Good Edit -->
-    <section id="principles" class="section dark-band">
+    <section id="principles" aria-labelledby="principles-heading" class="section dark-band">
       <div class="shell">
         <header class="section-head dark-head">
-          <span class="eyebrow-dark">03 / DESIGN &amp; EDITING PRINCIPLES</span>
-          <h2>What makes a <em>good edit?</em></h2>
+          <h2 id="principles-heading">Principles of a good edit</h2>
         </header>
         <div class="principles-grid">
-          <article class="principle-card"><span>01</span><h3>Timing</h3><p>Shot duration sets rhythm and gives viewers enough time to read text and absorb motion.</p></article>
-          <article class="principle-card"><span>02</span><h3>Visual Flow</h3><p>Connect scenes smoothly so the audience follows the progression from shot to shot without confusion.</p></article>
-          <article class="principle-card"><span>03</span><h3>Audio</h3><p>Layer speech, lower-volume background music, and crisp sound effects to reinforce attention.</p></article>
-          <article class="principle-card pillar-accent"><span>04</span><h3>Emphasis</h3><p>Use scale, contrast, bold titles, and targeted effects to direct the viewer&rsquo;s eye to what matters.</p></article>
+          <article class="principle-card"><img loading="lazy" src="assets/lesson/speed.jpg"
+              alt="Changing playback speed in CapCut">
+            <h3>Timing</h3>
+            <p>Shot duration sets rhythm and gives viewers enough time to read text and absorb motion.</p><button
+              type="button" data-time="55">Watch at 00:55 &rarr;</button>
+          </article>
+          <article class="principle-card"><img loading="lazy" src="assets/lesson/fade.jpg"
+              alt="Black Fade transition at the cut between scenes">
+            <h3>Visual Flow</h3>
+            <p>Connect scenes smoothly so the audience follows the progression from shot to shot without confusion.</p>
+            <button type="button" data-time="85">Watch at 01:25 &rarr;</button>
+          </article>
+          <article class="principle-card"><img loading="lazy" src="assets/lesson/audio.jpg"
+              alt="Music volume lowered beneath the voice track">
+            <h3>Audio</h3>
+            <p>Layer speech, lower-volume background music, and crisp sound effects to reinforce attention.</p><button
+              type="button" data-time="175">Watch at 02:55 &rarr;</button>
+          </article>
+          <article class="principle-card"><img loading="lazy" src="assets/lesson/title.jpg"
+              alt="Bold Look closer title in the preview">
+            <h3>Emphasis</h3>
+            <p>Use scale, contrast, bold titles, and targeted effects to direct the viewer&rsquo;s eye to what matters.
+            </p><button type="button" data-time="125">Watch at 02:05 &rarr;</button>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Designed Storyboard, Camera Shots, and Camera Angles -->
+    <!-- Designed Storyboard, Camera shots, and Camera angles -->
     <section id="storyboard" class="section storyboard-section" aria-labelledby="storyboard-heading">
       <div class="shell">
         <header class="section-head">
-          <span class="eyebrow">04 / STORYBOARD &amp; CAMERA LANGUAGE</span>
-          <h2 id="storyboard-heading">Plan before <em>you edit.</em></h2>
-          <p>A storyboard maps what viewers will see and hear in each shot before you record or edit. Planning shot sizes and camera angles ahead of time keeps scenes coherent and prevents wasted footage.</p>
+          <h2 id="storyboard-heading">Storyboards and camera techniques</h2>
+          <p>A storyboard maps what viewers will see and hear in each shot before you record or edit. Planning shot
+            sizes and camera angles ahead of time keeps scenes coherent and prevents wasted footage.</p>
         </header>
 
         <ol class="sequence-ribbon" aria-label="Production sequence">
-          <li><span>01</span>Idea</li>
-          <li><span>02</span>Script</li>
-          <li><span>03</span>Storyboard</li>
-          <li><span>04</span>Recording</li>
-          <li><span>05</span>Video editing</li>
-          <li><span>06</span>Final video</li>
+          <li>Idea</li>
+          <li>Script</li>
+          <li>Storyboard</li>
+          <li>Recording</li>
+          <li>Video editing</li>
+          <li>Final video</li>
         </ol>
 
         <div class="slate-board" aria-label="Six parts of a storyboard">
-          <div class="slate-clapper" aria-hidden="true"></div>
           <div class="slate-header">
-            <strong>SLATE 01 // STORYBOARD ANATOMY</strong>
+            <h3>Parts of a storyboard</h3>
             <span>16:9 FRAME PLAN</span>
           </div>
           <dl class="slate-grid">
             <div class="slate-cell">
-              <dt>01 &middot; Scene / Shot Number</dt>
+              <dt>Scene / Shot Number</dt>
               <dd>Marks where the shot belongs in sequence (for example, Scene 1, Shot 1).</dd>
             </div>
             <div class="slate-cell">
-              <dt>02 &middot; Sketch / Visual</dt>
+              <dt>Sketch / Visual</dt>
               <dd>Rough composition drawing showing subject placement inside the frame.</dd>
             </div>
             <div class="slate-cell">
-              <dt>03 &middot; Shot Description</dt>
+              <dt>Shot Description</dt>
               <dd>Brief note explaining the action or narrative purpose of the shot.</dd>
             </div>
             <div class="slate-cell">
-              <dt>04 &middot; Camera Shot</dt>
+              <dt>Camera Shot</dt>
               <dd>Framing scale and angle used to capture the subject or environment.</dd>
             </div>
             <div class="slate-cell">
-              <dt>05 &middot; Dialogue / Audio</dt>
+              <dt>Dialogue / Audio</dt>
               <dd>Cues for speech, voice-over, ambient sound, music, and sound effects.</dd>
             </div>
-            <div class="slate-cell slate-highlight">
-              <dt>06 &middot; Duration</dt>
+            <div class="slate-cell">
+              <dt>Duration</dt>
               <dd>Estimated screen time for the shot (for example, 5 seconds on the timeline).</dd>
             </div>
           </dl>
@@ -255,14 +302,16 @@
 
         <div class="cinema-group">
           <div class="cinema-head">
-            <h3>Camera Shots</h3>
+            <h3>Camera shots</h3>
             <p>Shot size controls how much of the subject and surroundings fills the 16:9 frame.</p>
           </div>
           <div class="cinema-grid">
             <article class="cinema-card shot-card">
               <div class="viewfinder-box">
                 <span class="vf-code">WS</span>
-                <img class="vf-img" src="assets/cinema/shot-wide.jpg" alt="Wide shot of two hikers standing full-body in a sweeping mountain valley establishing location and scale" loading="lazy">
+                <img class="vf-img" src="assets/cinema/shot-wide.jpg"
+                  alt="Wide shot of two hikers standing full-body in a sweeping mountain valley establishing location and scale"
+                  loading="lazy">
               </div>
               <h4>Wide / Long Shot</h4>
               <p>Shows the full subject and surroundings to establish location and scale.</p>
@@ -271,7 +320,9 @@
             <article class="cinema-card shot-card">
               <div class="viewfinder-box">
                 <span class="vf-code">MS</span>
-                <img class="vf-img" src="assets/cinema/shot-medium.jpg" alt="Medium shot framing a woman in a leather jacket from the waist up along an urban brick street" loading="lazy">
+                <img class="vf-img" src="assets/cinema/shot-medium.jpg"
+                  alt="Medium shot framing a woman in a leather jacket from the waist up along an urban brick street"
+                  loading="lazy">
               </div>
               <h4>Medium Shot</h4>
               <p>Frames the subject around the waist up, balancing body language and context.</p>
@@ -280,7 +331,9 @@
             <article class="cinema-card shot-card">
               <div class="viewfinder-box">
                 <span class="vf-code">CU</span>
-                <img class="vf-img" src="assets/cinema/shot-closeup.jpg" alt="Close-up portrait filling the frame with the subject's face and expression against soft bokeh" loading="lazy">
+                <img class="vf-img" src="assets/cinema/shot-closeup.jpg"
+                  alt="Close-up portrait filling the frame with the subject's face and expression against soft bokeh"
+                  loading="lazy">
               </div>
               <h4>Close-Up</h4>
               <p>Fills the frame with a face or object to emphasize emotion or detail.</p>
@@ -289,7 +342,8 @@
             <article class="cinema-card shot-card">
               <div class="viewfinder-box">
                 <span class="vf-code">ECU</span>
-                <img class="vf-img" src="assets/cinema/shot-extreme-closeup.jpg" alt="Extreme close-up macro photograph isolating a single human eye and iris" loading="lazy">
+                <img class="vf-img" src="assets/cinema/shot-extreme-closeup.jpg"
+                  alt="Extreme close-up macro photograph isolating a single human eye and iris" loading="lazy">
               </div>
               <h4>Extreme Close-Up</h4>
               <p>Isolates a small detail such as an eye or a key on a keyboard.</p>
@@ -298,7 +352,9 @@
             <article class="cinema-card shot-card">
               <div class="viewfinder-box">
                 <span class="vf-code">OTS</span>
-                <img class="vf-img" src="assets/cinema/shot-over-the-shoulder.jpg" alt="Over-the-shoulder interview shot framed past the foreground subject's shoulder toward the reporter and camera" loading="lazy">
+                <img class="vf-img" src="assets/cinema/shot-over-the-shoulder.jpg"
+                  alt="Over-the-shoulder interview shot framed past the foreground subject's shoulder toward the reporter and camera"
+                  loading="lazy">
               </div>
               <h4>Over-the-Shoulder</h4>
               <p>Frames the subject from behind another person&rsquo;s shoulder during dialogue.</p>
@@ -308,14 +364,16 @@
 
         <div class="cinema-group">
           <div class="cinema-head">
-            <h3>Camera Angles</h3>
+            <h3>Camera angles</h3>
             <p>Camera height and tilt reshape the viewer&rsquo;s perspective on the same subject.</p>
           </div>
           <div class="cinema-grid">
             <article class="cinema-card angle-card">
               <div class="viewfinder-box">
                 <span class="vf-code">0&deg; EYE-LEVEL</span>
-                <img class="vf-img" src="assets/cinema/angle-eye-level.jpg" alt="Eye-level portrait photographed straight-on at natural eye height with a level background" loading="lazy">
+                <img class="vf-img" src="assets/cinema/angle-eye-level.jpg"
+                  alt="Eye-level portrait photographed straight-on at natural eye height with a level background"
+                  loading="lazy">
               </div>
               <h4>Eye-Level</h4>
               <p>A straight-on view that gives a natural, grounded perspective.</p>
@@ -324,7 +382,9 @@
             <article class="cinema-card angle-card">
               <div class="viewfinder-box">
                 <span class="vf-code vf-coral">+35&deg; LOW</span>
-                <img class="vf-img" src="assets/cinema/angle-low.jpg" alt="Low angle photograph looking sharply upward at two people raising a flag against converging poles and sky" loading="lazy">
+                <img class="vf-img" src="assets/cinema/angle-low.jpg"
+                  alt="Low angle photograph looking sharply upward at two people lowering a flag against converging poles and sky"
+                  loading="lazy">
               </div>
               <h4>Low Angle</h4>
               <p>Looking up makes the subject appear dominant, heroic, or monumental.</p>
@@ -333,7 +393,9 @@
             <article class="cinema-card angle-card">
               <div class="viewfinder-box">
                 <span class="vf-code">-40&deg; HIGH</span>
-                <img class="vf-img" src="assets/cinema/angle-high.jpg" alt="High angle photograph looking down from above at a worker opening a street hydrant" loading="lazy">
+                <img class="vf-img" src="assets/cinema/angle-high.jpg"
+                  alt="High angle photograph looking down from above at a worker opening a street hydrant"
+                  loading="lazy">
               </div>
               <h4>High Angle</h4>
               <p>Looking down reduces visual weight and makes the subject feel smaller.</p>
@@ -342,7 +404,9 @@
             <article class="cinema-card angle-card">
               <div class="viewfinder-box">
                 <span class="vf-code">-90&deg; BIRD&rsquo;S-EYE</span>
-                <img class="vf-img" src="assets/cinema/angle-birds-eye.jpg" alt="Bird's-eye vertical top-down photograph looking straight down at a crosswalk intersection and pedestrians" loading="lazy">
+                <img class="vf-img" src="assets/cinema/angle-birds-eye.jpg"
+                  alt="Bird's-eye vertical top-down photograph looking straight down at a crosswalk intersection and pedestrians"
+                  loading="lazy">
               </div>
               <h4>Bird&rsquo;s-Eye View</h4>
               <p>A straight-down overhead view reveals spatial layout and movement paths.</p>
@@ -351,7 +415,9 @@
             <article class="cinema-card angle-card">
               <div class="viewfinder-box">
                 <span class="vf-code vf-coral">22&deg; DUTCH</span>
-                <img class="vf-img" src="assets/cinema/angle-dutch.jpg" alt="Dutch angle photograph with a tilted diagonal perspective showing a high-rise tower leaning across the sky" loading="lazy">
+                <img class="vf-img" src="assets/cinema/angle-dutch.jpg"
+                  alt="Dutch angle photograph with a tilted diagonal perspective showing a high-rise tower leaning across the sky"
+                  loading="lazy">
               </div>
               <h4>Dutch Angle</h4>
               <p>A tilted horizon introduces tension, energy, or visual disorientation.</p>
@@ -361,18 +427,14 @@
       </div>
     </section>
 
-    <!-- Closing Band -->
-    <section class="section closing-band">
-      <div class="shell">
-        <div class="closing-card">
-          <span class="eyebrow-dark">READY TO EDIT</span>
-          <h2>Make your <em>own edit.</em></h2>
-          <p>Start with one clear idea, organize your media, shape your pacing on the timeline, and review every frame before hitting export.</p>
-          <div class="actions">
-            <a class="button hero-primary" href="#video">Rewatch Lesson Video</a>
-            <a class="button hero-secondary" href="#learn">Review Fundamentals</a>
-          </div>
+    <section id="practice" aria-labelledby="practice-heading" class="closing-band">
+      <div class="shell closing-content">
+        <div>
+          <h2 id="practice-heading">Make your own edit.</h2>
+          <p>Film the same subject from three distances. Cut the shots into a 15–30 second video that reveals a detail
+            at the end.</p>
         </div>
+        <a href="#video">Rewatch tutorial &uarr;</a>
       </div>
     </section>
   </main>
@@ -387,4 +449,5 @@
     </div>
   </footer>
 </body>
+
 </html>
