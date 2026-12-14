@@ -1,10 +1,21 @@
 (() => {
   'use strict';
 
+  const preview = document.querySelector('#shot-image');
+  const shots = document.querySelectorAll('.shot-picker button');
+  for (const button of shots) {
+    button.addEventListener('click', () => {
+      const frame = button.querySelector('img');
+      preview.src = frame.src;
+      preview.alt = frame.dataset.description;
+      for (const shot of shots) shot.setAttribute('aria-pressed', String(shot === button));
+    });
+  }
+
   const header = document.querySelector('.site-header');
   const menuToggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#nav-links');
-  const mobileLayout = window.matchMedia('(max-width: 860px)');
+  const mobileLayout = window.matchMedia('(max-width: 1120px)');
 
   function setMenu(open, restoreFocus = false) {
     if (!menuToggle) return;
@@ -86,6 +97,43 @@
   const ccToggle = document.getElementById('cc-toggle');
   const trackEl = document.getElementById('lesson-subtitles');
 
+  const status = document.querySelector('#playback-status');
+  let localVideo;
+  let request = 0;
+
+  async function playMoment(time) {
+    const token = ++request;
+    video.scrollIntoView({ block: 'center' });
+    video.focus({ preventScroll: true });
+    status.textContent = '';
+    try {
+      // A basic static server may ignore byte ranges. Cache one seekable copy
+      // only when the requested time cannot be reached by the player.
+      if (time && video.readyState && location.protocol !== 'file:' &&
+          (!video.seekable.length || video.seekable.end(video.seekable.length - 1) < time)
+          && !video.src.startsWith('blob:')) {
+        video.pause();
+        status.textContent = 'Loading the video…';
+        localVideo ??= fetch(video.currentSrc, { cache: 'no-store', signal: AbortSignal.timeout(60000) }).then(response => {
+          if (!response.ok) throw new Error('Video unavailable');
+          return response.blob();
+        });
+        const file = await localVideo;
+        if (token !== request) return;
+        video.src = URL.createObjectURL(file);
+      }
+      status.textContent = '';
+      video.currentTime = time ? time + 0.05 : 0;
+      await video.play();
+    } catch {
+      if (token !== request) return;
+      localVideo = null;
+      status.textContent = 'Press play to continue or choose a time on the playback bar.';
+    }
+  }
+  document.querySelectorAll('[data-time]').forEach(button => {
+    button.addEventListener('click', () => playMoment(Number(button.dataset.time)));
+  });
   const EN_CUES = [
     [0.0, 5.8, 'Hello, everyone! Today, I will demonstrate how to edit videos using CapCut Desktop.'],
     [5.8, 10.0, 'First, open the application and create a new project.'],
