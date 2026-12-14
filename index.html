@@ -9,7 +9,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0e14'/%3E%3Cpath d='M11 8l13 8-13 8V8z' fill='%2300d4c8'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
@@ -88,14 +88,20 @@
               <div><dt>Software</dt><dd>CapCut Desktop (Windows)</dd></div>
               <div><dt>Runtime</dt><dd>4 minutes</dd></div>
               <div><dt>Output</dt><dd>1080p &middot; H.264 &middot; MP4 &middot; 30 fps</dd></div>
+              <div><dt>Subtitles</dt><dd>English (CC)</dd></div>
             </dl>
           </div>
 
           <figure class="video-bezel">
             <video id="lesson-video" class="lesson-video" controls preload="metadata" playsinline aria-label="CapCut Desktop 4-Minute Tutorial">
-              <source src="assets/video/CapCut-Desktop-4-Minute-Tutorial.mp4" type="video/mp4">
+              <source src="assets/video/CapCut-Tutorial-4min-Edited.mp4" type="video/mp4">
+              <track id="lesson-subtitles" kind="subtitles" src="assets/video/capcut-tutorial-en.vtt" srclang="en" label="English">
               Your browser does not support HTML5 video.
             </video>
+            <figcaption class="video-caption-bar">
+              <span>Subtitles: English</span>
+              <button type="button" class="cc-toggle" id="cc-toggle" aria-pressed="false">CC: OFF</button>
+            </figcaption>
           </figure>
         </div>
       </div>
